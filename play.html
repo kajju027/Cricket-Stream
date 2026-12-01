@@ -20,12 +20,8 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Acme&amp;family=Amaranth:wght@400;700&amp;family=Barlow:wght@500;600&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
 <script>
-/* Playlist shaping that works for EVERY engine (JW Player, hls.js):
-   1) keeps ONE quality only: 720p, else 1080p, else the closest one
-   2) revives frozen live playlists by generating the next .ts segments
-   It hooks fetch + XMLHttpRequest, so JW Player's own loader gets the fixed playlist too. */
 (function(){
 'use strict';
 var st = { on: false, safetyMs: 8000, extendOff: false, miss404: 0 };
@@ -145,7 +141,6 @@ function reset(){
   st.miss404 = 0;
 }
 
-/* ---- fetch hook ---- */
 try {
   var nFetch = window.fetch;
   if (typeof nFetch === 'function'){
@@ -176,7 +171,6 @@ try {
   }
 } catch(e){}
 
-/* ---- XMLHttpRequest hook (prototype level, so it also catches references the player saved early) ---- */
 try {
   var XP = XMLHttpRequest.prototype;
   var dText = Object.getOwnPropertyDescriptor(XP, 'responseText');
@@ -309,7 +303,6 @@ html[data-theme=light] .i-moon,html:not([data-theme=light]) .i-sun{display:none}
 .cta:active{filter:brightness(.92)}
 @media (orientation:landscape) and (max-height:520px){.stage{aspect-ratio:auto;height:calc(100vh - 52px - env(safe-area-inset-top));height:calc(100dvh - 52px - env(safe-area-inset-top))}.page{max-width:none}}
 @media (prefers-reduced-motion:reduce){.ring,.badge i{animation:none}}
-/* ===== JW Player skin (netflix) ===== */
 html{font-size:62.5%}
 :root{--red:#e50914;--white:#f7f7f7;--black:#181919}
 .jw-svg-icon-buffer { color:var(--red) !important; }
@@ -466,6 +459,27 @@ html{font-size:62.5%}
 
 .jw-svg-icon-buffer { display:none !important; }
 
+#popup{position:fixed;inset:0;background:rgba(0,0,0,.92);display:flex;padding:12px;z-index:99999;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#popup .pp-box{width:100%;max-width:340px;margin:auto;background:#1c1d22;border:2px solid #00bfff;border-radius:24px;padding:29px 20px 20px;text-align:center;position:relative;box-shadow:0 0 14px rgba(0,191,255,.3),0 18px 40px rgba(0,0,0,.55);animation:ppIn .5s cubic-bezier(.175,.885,.32,1.275) both}
+@keyframes ppIn{0%{opacity:0;transform:scale(.8) translateY(30px)}60%{opacity:1;transform:scale(1.03) translateY(-4px)}100%{opacity:1;transform:scale(1) translateY(0)}}
+#popup .pp-close{position:absolute;top:10px;right:10px;width:30px;height:30px;padding:0;border:1.5px solid rgba(255,204,0,.5);border-radius:50%;background:rgba(255,204,0,.12);display:flex;align-items:center;justify-content:center;z-index:2;-webkit-user-select:none;user-select:none;-webkit-appearance:none;appearance:none;touch-action:manipulation;transition:background .18s,border-color .18s,transform .18s}
+#popup .pp-close::after{content:'';position:absolute;top:-7px;right:-7px;bottom:-7px;left:-7px}
+#popup .pp-close:hover{background:rgba(255,204,0,.22);border-color:rgba(255,204,0,.8)}
+#popup .pp-close:active{transform:scale(.9)}
+#popup .pp-close:focus-visible{outline:2px solid #ffcc00;outline-offset:2px}
+#popup .pp-close svg{display:block;width:12px;height:12px;flex-shrink:0;pointer-events:none}
+#popup .pp-title{color:#ffcc00;font-family:"Acme",sans-serif;font-weight:400;font-size:clamp(21px,6.4vw,27px);line-height:1.25;margin-bottom:9px}
+#popup .pp-text{margin-bottom:22px}
+#popup .pp-text b{color:#fff;font-family:"Amaranth",sans-serif;font-size:clamp(16px,4.8vw,18px);letter-spacing:.4px;display:block}
+#popup .pp-btn{width:100%;padding:13px;border:0;border-radius:12px;font-family:"Amaranth",sans-serif;cursor:pointer;-webkit-appearance:none;appearance:none;touch-action:manipulation;transition:transform .18s}
+#popup .pp-btn:active{transform:scale(.95)}
+#popup .pp-join{display:flex;align-items:center;justify-content:center;gap:10px;height:50px;padding:0 18px;margin-bottom:10px;border-radius:9px;font-size:16px;font-weight:700;letter-spacing:.8px;color:#fff;background:linear-gradient(180deg,#1ba7ff,#0a7fd8);box-shadow:0 5px 18px rgba(0,150,255,.3);transition:transform .18s,filter .18s}
+#popup .pp-join:hover{filter:brightness(1.07)}
+#popup .pp-join svg{width:19px;height:19px;flex-shrink:0;display:block}
+#popup .pp-joined{display:block;width:90%;height:42px;padding:0 14px;margin:0 auto;background:transparent;color:#aab0bd;font-size:13px;border:1px solid rgba(255,255,255,.14);border-radius:9px;transition:color .18s,border-color .18s,transform .18s}
+#popup .pp-joined:hover{color:#fff;border-color:rgba(255,255,255,.32)}
+@media (max-width:360px){#popup .pp-box{padding:24px 16px 16px}}
+@media (prefers-reduced-motion:reduce){#popup *,#popup *::before,#popup *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
@@ -507,7 +521,7 @@ html{font-size:62.5%}
 </main>
 <div class="buy">
   <div class="buy-in">
-    <div><div class="bt">Watch @ Free</div><div class="bs">No pass. No sign-in. 100% free for everyone.</div></div>
+    <div><div class="bt">Watch Free</div><div class="bs">No pass or sign-in required. Free for everyone.</div></div>
     <button id="cta" class="cta" type="button">Copy link</button>
   </div>
 </div>
@@ -669,7 +683,7 @@ function showWaiting(){
   }
   var passed = match && match.status !== 'LIVE' && start;
   showCover(coverTitle() + '<div class="cl">' + (passed || (match && match.status === 'LIVE') ? 'Broadcasting soon' : 'Starting soon') +
-    '</div><div class="cm">The stream will start automatically. Please keep this page open.</div>');
+    '</div><div class="cm">The stream starts automatically. Please keep this page open.</div>');
 }
 
 function resolve(m){
@@ -688,7 +702,6 @@ function resolve(m){
         var mm = k.match(/^(\d+)p$/i);
         return { h: mm ? +mm[1] : 0, u: st[k] };
       }).filter(function(x){ return x.h && x.u; });
-      // only 720p, then 1080p. If neither exists keep the single closest one.
       var pref = cand.filter(function(x){ return x.h === 720; }).concat(cand.filter(function(x){ return x.h === 1080; }));
       if (!pref.length && cand.length){
         cand.sort(function(a, b){ return Math.abs(a.h - 720) - Math.abs(b.h - 720); });
@@ -798,8 +811,6 @@ function destroyHls(){
   if (hls){ try { hls.destroy(); } catch(e){} hls = null; }
 }
 
-/* iPhone / iPad / Safari play HLS natively, where no script can fix the playlist.
-   There we use the hls.js engine (it can), everywhere else JW Player. */
 function isApple(){
   var ua = navigator.userAgent || '';
   return /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) ||
@@ -1144,9 +1155,9 @@ function paintInfo(){
     : esc(teams[0]);
   var status = m.status === 'LIVE' ? 'Live now' : (m.status === 'COMPLETED' ? 'Ended' : 'Upcoming');
   $('crumb').innerHTML = (m.tournament ? '<span class="tr">' + esc(m.tournament) + '</span> &bull; ' : '') + esc(status);
-  var about = m.tournament
-    ? 'In the ' + m.tournament + ', ' + (teams.length === 2 ? teams[0] + ' faces off against ' + teams[1] : teams[0]) + ' in what’s expected to be a thrilling contest.'
-    : (teams.length === 2 ? teams[0] + ' faces off against ' + teams[1] + ' in what’s expected to be a thrilling contest.' : teams[0]);
+  var fixture = teams.length === 2 ? teams[0] + ' face off against ' + teams[1] : teams[0];
+  var about = (m.tournament ? fixture + ' in the ' + m.tournament + '.' : fixture + '.') +
+    ' Watch the live stream free on this page.';
   $('about').textContent = about;
   var when = m.startMs
     ? new Date(m.startMs).toLocaleString(undefined, { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' })
@@ -1209,7 +1220,7 @@ function load(){
       var list = Array.isArray(data) ? data : (Array.isArray(data.matches) ? data.matches : []);
       var raw = list.filter(function(x){ return String(x.match_id) === matchId; })[0];
       if (!raw){
-        showError('Match not found', 'This match is no longer available. Go back and pick another one.');
+        showError('Match not found', 'This match is no longer available. Please go back and choose another match.');
         return;
       }
       match = normalize(raw);
@@ -1346,5 +1357,139 @@ if (!matchId){
 }
 })();
 </script>
-</body>
+<div id="popup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+  <div class="pp-box">
+    <button class="pp-close" id="popupClose" type="button" aria-label="Close popup">
+      <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><line x1="2.5" y1="2.5" x2="9.5" y2="9.5" stroke="#FFCC00" stroke-width="2" stroke-linecap="round"/><line x1="9.5" y1="2.5" x2="2.5" y2="9.5" stroke="#FFCC00" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="pp-title" id="popupTitle">Follow Us</div>
+    <div class="pp-text"><b>CRICKET NEWS POINT</b></div>
+    <button type="button" class="pp-btn pp-join" id="btnJoinNow"><span>JOIN NOW</span></button>
+    <button type="button" class="pp-btn pp-joined" id="btnAlreadyJoined">Continue Watching</button>
+  </div>
+</div>
+<script>
+(function(){
+'use strict';
+
+var PR = {};
+PR.JOIN_LINK = 'https://whatsapp.com/channel/0029VaeylYYBPzjVNomWuZ0T';
+PR.AD_URL = 'https://capitalhospitals.org/1/2a1aa6764f2ac5eca6a9750b10d1d164';
+
+PR.SCHEMES = [
+  { bg: 'linear-gradient(135deg,#43a047,#2e7d32)', color: '#fff',    shadow: 'rgba(67,160,71,.40)' },
+  { bg: 'linear-gradient(90deg,#1bcc26,#17b823)',  color: '#fff',    shadow: 'rgba(27,204,38,.38)' },
+  { bg: 'linear-gradient(90deg,#11f7e0,#0dcaba)',  color: '#003d36', shadow: 'rgba(17,247,224,.38)' },
+  { bg: 'linear-gradient(90deg,#ffd60a,#ffb703)',  color: '#3d2b00', shadow: 'rgba(255,190,10,.42)' },
+  { bg: 'linear-gradient(90deg,#ff5fa2,#ff2d78)',  color: '#fff',    shadow: 'rgba(255,93,162,.38)' },
+  { bg: 'linear-gradient(90deg,#8e5bff,#6a35ff)',  color: '#fff',    shadow: 'rgba(142,91,255,.38)' }
+];
+
+var scheme = PR.SCHEMES[Math.floor(Math.random() * PR.SCHEMES.length)];
+var adState = 'idle';
+var retryCount = 0;
+var retryTimer = null;
+var retryDelays = [500, 1500];
+var popupClosed = false;
+var closing = false;
+
+function isMobile(){
+  var ua = navigator.userAgent || navigator.vendor || '';
+  if (/android|iphone|ipad|ipod|iemobile|blackberry|opera mini|mobile/i.test(ua)) return true;
+  if (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) return true;
+  return false;
+}
+
+function loadAd(){
+  if (!PR.AD_URL || !popupClosed) return;
+  if (adState === 'loading' || adState === 'ready') return;
+  if (navigator.onLine === false) return;
+  clearTimeout(retryTimer);
+  retryTimer = null;
+  adState = 'loading';
+  var el = document.createElement('script');
+  el.setAttribute('data-cfasync', 'false');
+  el.setAttribute('fetchpriority', 'high');
+  el.async = true;
+  el.onload = function(){
+    adState = 'ready';
+    el.onload = el.onerror = null;
+  };
+  el.onerror = function(){
+    el.onload = el.onerror = null;
+    if (el.parentNode) el.parentNode.removeChild(el);
+    adState = 'failed';
+    if (retryCount < retryDelays.length){
+      retryTimer = setTimeout(loadAd, retryDelays[retryCount++]);
+    }
+  };
+  el.src = PR.AD_URL;
+  document.body.appendChild(el);
+}
+
+document.addEventListener('visibilitychange', function(){
+  if (document.visibilityState !== 'visible' || adState !== 'failed') return;
+  retryCount = 0;
+  loadAd();
+}, false);
+
+window.addEventListener('online', function(){
+  if (adState === 'loading' || adState === 'ready') return;
+  retryCount = 0;
+  loadAd();
+}, false);
+
+function openTab(url){
+  if (!url) return;
+  var a = document.createElement('a');
+  a.href = url;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(function(){ if (a.parentNode) a.parentNode.removeChild(a); }, 150);
+}
+
+function closePopup(){
+  var popup = document.getElementById('popup');
+  if (!popup || closing || popup.style.display === 'none') return;
+  closing = true;
+  popup.style.transition = 'opacity .2s';
+  popup.style.opacity = '0';
+  popup.style.pointerEvents = 'none';
+  popup.setAttribute('aria-hidden', 'true');
+  setTimeout(function(){
+    popup.style.display = 'none';
+    closing = false;
+    popupClosed = true;
+    loadAd();
+  }, 220);
+}
+
+function init(){
+  var join = document.getElementById('btnJoinNow');
+  if (join){
+    join.style.background = scheme.bg;
+    join.style.color = scheme.color;
+    join.style.boxShadow = '0 5px 18px ' + scheme.shadow;
+    join.addEventListener('click', function(){
+      if (isMobile()) window.location.href = PR.JOIN_LINK;
+      else openTab(PR.JOIN_LINK);
+      closePopup();
+    });
+  }
+  var joined = document.getElementById('btnAlreadyJoined');
+  if (joined) joined.addEventListener('click', closePopup);
+  var close = document.getElementById('popupClose');
+  if (close) close.addEventListener('click', closePopup);
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' || e.key === 'Esc') closePopup();
+  });
+}
+
+init();
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a634209e59d5a8ff',t:'MTc5NjE0OTQ1Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a634209e59d5a8ff',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
