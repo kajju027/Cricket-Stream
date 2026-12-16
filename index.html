@@ -1,909 +1,251 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Cricket News Point – Free HD Live Cricket Streaming</title>
-
-  <meta name="description" content="Watch free HD live cricket streaming on Cricket News Point. IPL, T20 World Cup, FIFA World Cup and live cricket scores.">
-  <meta name="keywords" content="Cricket News Point, Cricket Club, live cricket streaming, IPL live, T20 World Cup, FIFA World Cup, live cricket scores">
-  <meta name="author" content="You">
+  <title>CnpTV - Free HD Live Cricket Streaming</title>
+  <meta name="description" content="Watch free HD live cricket streaming on CnpTV.">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="theme-color" content="#0a0d16">
-  <link rel="canonical" href="https://liivestream.pages.dev/">
-
-  <meta property="og:site_name" content="Cricket News Point">
-  <meta property="og:title" content="Cricket News Point – Free HD Live Cricket Streaming">
-  <meta property="og:description" content="Watch free HD live cricket streaming on Cricket News Point. IPL, T20 World Cup and live scores.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://liivestream.pages.dev/#">
-  <meta property="og:locale" content="en_IN">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Cricket News Point – Free HD Live Cricket Streaming">
-
+  <link rel="canonical" href="https://freecricket.pages.dev/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://capitalhospitals.org/">
-  <link rel="preload" as="script" href="https://capitalhospitals.org/1/2a1aa6764f2ac5eca6a9750b10d1d164" fetchpriority="high">
-  <link rel="preconnect" href="https://sonujson-v7.pages.dev">
-  <link rel="dns-prefetch" href="https://sonujson-v7.pages.dev">
-
-  <link href="https://fonts.googleapis.com/css2?family=Acme&family=Alata&family=Amaranth:wght@400;700&display=swap" rel="stylesheet">
-
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BSW772KQX6"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-BSW772KQX6');
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Cricket News Point",
-    "alternateName": ["Cricket Club", "CNP"],
-    "url": "https://india-vs-nz.pages.dev/",
-    "author": { "@type": "Person", "name": "You" }
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Cricket News Point",
-    "alternateName": ["Cricket Club", "CNP"],
-    "url": "https://india-vs-nz.pages.dev/",
-    "founder": { "@type": "Person", "name": "You" }
-  }
-  </script>
-
+  <link rel="preconnect" href="https://sonujson-v8.pages.dev">
+  <link rel="dns-prefetch" href="https://sonujson-v8.pages.dev">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Acme&family=Alata&family=Amaranth:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Acme&family=Alata&family=Amaranth:wght@400;700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Acme&family=Alata&family=Amaranth:wght@400;700&display=swap"></noscript>
   <style>
-
-    *,
-    *::before,
-    *::after {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    /* =====================================================================
-       EASY COLOR SETTINGS  -  change a colour code here, the whole page updates
-       (#ffffff = white, #000000 = black, #ff0000 = red, transparent = no colour)
-       ===================================================================== */
-    :root {
-      /* ---- PAGE BACKGROUND ---- */
-      --page-bg:   #0a0d16;
-      --page-glow: rgba(13, 110, 253, .16);
-
-      /* ---- VIDEO PLAYER outline ---- */
-      --video-border: rgba(0, 191, 255, .55);
-
-      /* ---- BIG DARK BOX behind the two cards (it has NO border now) ----
-         Want it invisible?  use:  --panel-bg: transparent;  */
-      --panel-bg: linear-gradient(180deg, #0e121d, #0b0e17);
-
-      /* ---- "FOLLOW" CARD (holds poster + WhatsApp + Telegram buttons) ---- */
-      --follow-card-bg:     linear-gradient(180deg, #151c2c, #0f1523);
-      --follow-card-border: #2a3550;
-
-      /* =================================================================
-         >>>>>>>>>>  POSTER BACKGROUND COLOUR  -  CHANGE HERE  <<<<<<<<<<
-         This is the colour AROUND / BEHIND the poster image.
-           transparent  = automatically the SAME as the card behind it (recommended)
-           #0f1523      = any colour code you like (e.g. to test manually)
-         --poster-pad : thickness of the coloured frame around the poster (0px = none)
-         ================================================================= */
-      --poster-bg:     transparent;
-      --poster-pad:    0px;
-      --poster-border: transparent;
-
-      /* ---- WHATSAPP & TELEGRAM buttons ---- */
-      --whatsapp-bg: linear-gradient(135deg, #25d366, #16a34a);
-      --telegram-bg: linear-gradient(135deg, #229ff2, #0b5ad9);
-
-      /* ---- PROMOTION BOX (separate box at the bottom) ---- */
-      --promo-box-bg:     linear-gradient(180deg, #0f2c42, #0c2234);
-      --promo-box-border: #00bfff;
-      --promo-btn-bg:     rgba(0, 191, 255, .09);
-      --promo-btn-border: rgba(0, 191, 255, .45);
-    }
-
-    html { color-scheme: dark; }
-
-    button,
-    input,
-    textarea,
-    select {
-      font: inherit;
-      color: inherit;
-    }
-
-    html {
-      -webkit-text-size-adjust: 100%;
-      text-size-adjust: 100%;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    body {
-      background-color: var(--page-bg);
-      background-image: radial-gradient(ellipse 85% 360px at 50% 0, var(--page-glow), transparent 72%);
-      background-repeat: no-repeat;
-      font-family: 'Alata', sans-serif;
-      display: flex;
-      justify-content: center;
-      padding: 10px;
-      padding-bottom: max(10px, env(safe-area-inset-bottom));
-      min-height: 100vh;
-      min-height: 100dvh;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 500px;
-      display: flex;
-      flex-direction: column;
-      gap: 11px;
-      animation: fadeUp .48s ease both;
-    }
-
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(8px) }
-      to   { opacity: 1; transform: translateY(0) }
-    }
-
-    .card {
-      background: linear-gradient(135deg, #0d6efd, #0a58ca);
-      border-radius: 15px;
-      padding: 15px 18px;
-      color: #fff;
-      text-align: center;
-      box-shadow: 0 8px 22px rgba(13, 110, 253, .22);
-      position: relative;
-    }
-
-    .header-content {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-    }
-
-    .header {
-      font-size: 21px;
-      font-weight: 700;
-      font-family: 'Acme', sans-serif;
-      letter-spacing: .2px;
-      flex: 1;
-      text-align: center;
-      word-break: break-word;
-      padding: 0 48px;
-    }
-
-    .bell-container {
-      position: absolute;
-      right: 0;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 40px;
-      height: 40px;
-      background: rgba(0, 0, 0, .4);
-      border-radius: 50%;
-      border: 2px solid rgba(255, 255, 255, .8);
-      -webkit-user-select: none;
-      user-select: none;
-      transition: transform .25s;
-    }
-
-    .bell-container:hover  { transform: scale(1.1) }
-    .bell-container:active { transform: scale(.88) }
-
-    .bell-svg {
-      width: 19px;
-      height: 19px;
-      fill: #ffd700;
-      transform-origin: top center;
-    }
-
-    .bell-svg.ringing { animation: bellRing .65s ease forwards }
-
-    @keyframes bellRing {
-      0%   { transform: rotate(0) }
-      10%  { transform: rotate(22deg) }
-      20%  { transform: rotate(-20deg) }
-      30%  { transform: rotate(16deg) }
-      40%  { transform: rotate(-12deg) }
-      50%  { transform: rotate(8deg) }
-      60%  { transform: rotate(-5deg) }
-      75%  { transform: rotate(3deg) }
-      100% { transform: rotate(0) }
-    }
-
-    .video-wrapper {
-      background: #000;
-      border-radius: 15px;
-      overflow: hidden;
-      position: relative;
-      padding-top: 56.25%;
-      box-shadow: 0 0 0 2px var(--video-border), 0 0 10px rgba(0, 191, 255, .10);
-    }
-
-    @media (max-width: 480px) {
-      .video-wrapper { padding-top: 80% }
-    }
-
-    .video-wrapper iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-
-    .error-box {
-      display: none;
-      background: linear-gradient(135deg, #ff4d4d, #cc0000);
-      color: #fff;
-      padding: 22px;
-      border-radius: 13px;
-      font-weight: 600;
-      text-align: center;
-      font-size: 15px;
-    }
-
-    .panel {
-      background: var(--panel-bg);
-      border: none;
-      border-radius: 28px;
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .info-card {
-      border-radius: 22px;
-      padding: 16px 16px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .join-card {
-      background: var(--follow-card-bg);
-      border: 2px solid var(--follow-card-border);
-    }
-
-    .promo-box {
-      background: var(--promo-box-bg);
-      border: 2px solid var(--promo-box-border);
-      box-shadow: 0 0 14px rgba(0, 191, 255, .22);
-      padding: 12px;
-    }
-
-    .action-title {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 7px;
-    }
-
-    .action-title span {
-      font-weight: 500;
-      color: #a9b6cc;
-      font-size: .83rem;
-    }
-
-    .action-button {
-      font-family: inherit;
-      line-height: 1.25;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 14px 16px;
-      border-radius: 12px;
-      font-size: 14px;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      border: none;
-      width: 100%;
-      -webkit-user-select: none;
-      user-select: none;
-      -webkit-appearance: none;
-      appearance: none;
-      touch-action: manipulation;
-      transition: transform .22s, box-shadow .22s;
-      background: linear-gradient(135deg, #43a047, #2e7d32);
-      color: #fff;
-    }
-
-    .action-button:active { transform: scale(.97) }
-
-    .join-banner {
-      display: block;
-      width: 100%;
-      aspect-ratio: 1792 / 592;
-      padding: var(--poster-pad);
-      border-radius: 12px;
-      overflow: hidden;
-      background: var(--poster-bg);
-      background-clip: padding-box;
-      border: 1px solid var(--poster-border);
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .join-banner img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      border-radius: max(0px, calc(11px - var(--poster-pad)));
-    }
-
-    .btn-whatsapp {
-      background: var(--whatsapp-bg) !important;
-      color: #fff !important;
-      text-shadow: 0 1px 1px rgba(0, 0, 0, .22);
-      box-shadow: 0 4px 14px rgba(37, 211, 102, .25);
-    }
-
-    .btn-telegram {
-      background: var(--telegram-bg) !important;
-      color: #fff !important;
-      text-shadow: 0 1px 1px rgba(0, 0, 0, .22);
-      box-shadow: 0 4px 14px rgba(34, 159, 242, .28);
-    }
-
-    .btn-row {
-      display: flex;
-      flex-direction: column;
-      gap: 11px;
-      width: 100%;
-    }
-
-    .promo-card {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      width: 100%;
-      padding: 10px 12px 10px 10px;
-      border-radius: 14px;
-      background: var(--promo-btn-bg);
-      border: 1px solid var(--promo-btn-border);
-      color: #fff;
-      text-decoration: none;
-      text-align: left;
-      -webkit-user-select: none;
-      user-select: none;
-      touch-action: manipulation;
-      transition: transform .2s, border-color .2s, background .2s;
-    }
-
-    .promo-card:hover {
-      border-color: #00bfff;
-      background: rgba(0, 191, 255, .14);
-    }
-
-    .promo-card:active { transform: scale(.985) }
-
-    .promo-card:focus-visible {
-      outline: 2px solid #00bfff;
-      outline-offset: 3px;
-    }
-
-    .promo-ico {
-      flex-shrink: 0;
-      width: 42px;
-      height: 42px;
-      border-radius: 13px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #04202f;
-      background: linear-gradient(135deg, #46dcff, #0a8cf0);
-      box-shadow: 0 4px 12px rgba(0, 163, 255, .38), inset 0 1px 0 rgba(255, 255, 255, .45);
-    }
-
-    .promo-ico svg { width: 23px; height: 23px; display: block; }
-
-    .promo-txt {
-      flex: 1;
-      min-width: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .promo-title { font-size: 13.5px; line-height: 1.3; color: #fff; }
-    .promo-sub   { font-size: 11.5px; line-height: 1.3; color: #8fd9f7; }
-
-    .promo-go {
-      flex-shrink: 0;
-      width: 30px;
-      height: 30px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: rgba(0, 191, 255, .14);
-      border: 1px solid rgba(0, 191, 255, .45);
-      color: #5fdcff;
-      transition: transform .2s;
-    }
-
-    .promo-card:hover .promo-go { transform: translateX(2px) }
-    .promo-go svg { width: 14px; height: 14px; display: block; }
-
-    .popup-overlay {
-      position: fixed;
-      top: 0;
-      right: 0;
-      bottom: 0;
-      left: 0;
-      background: rgba(0, 0, 0, .92);
-      display: flex;
-      padding: 12px;
-      z-index: 99999;
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
-    }
-
-    .popup-box {
-      width: 100%;
-      max-width: 340px;
-      margin: auto;
-      background: #1C1D22;
-      border: 2px solid #00BFFF;
-      border-radius: 24px;
-      padding: 29px 20px 20px;
-      text-align: center;
-      position: relative;
-      box-shadow:
-        0 0 14px rgba(0, 191, 255, .30),
-        0 18px 40px rgba(0, 0, 0, .55);
-      animation: popIn .5s cubic-bezier(.175, .885, .32, 1.275) both;
-    }
-
-    @keyframes popIn {
-      0%   { opacity: 0; transform: scale(.8) translateY(30px) }
-      60%  { opacity: 1; transform: scale(1.03) translateY(-4px) }
-      100% { opacity: 1; transform: scale(1) translateY(0) }
-    }
-    .popup-close {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      width: 30px;
-      height: 30px;
-      padding: 0;
-      border: 1.5px solid rgba(255, 204, 0, .5);
-      border-radius: 50%;
-      background: rgba(255, 204, 0, .12);
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      z-index: 2;
-      -webkit-user-select: none;
-      user-select: none;
-      -webkit-appearance: none;
-      appearance: none;
-      -webkit-tap-highlight-color: transparent;
-      touch-action: manipulation;
-      transition: background .18s, border-color .18s, transform .18s;
-    }
-
-    .popup-close::after {
-      content: '';
-      position: absolute;
-      top: -7px;
-      right: -7px;
-      bottom: -7px;
-      left: -7px;
-    }
-
-    .popup-close:hover {
-      background: rgba(255, 204, 0, .22);
-      border-color: rgba(255, 204, 0, .8);
-    }
-
-    .popup-close:active { transform: scale(.9) }
-
-    .popup-close:focus-visible {
-      outline: 2px solid #ffcc00;
-      outline-offset: 2px;
-    }
-
-    .popup-close svg {
-      display: block;
-      width: 12px;
-      height: 12px;
-      flex-shrink: 0;
-      pointer-events: none;
-    }
-
-    .popup-title {
-      color: #ffcc00;
-      font-family: 'Acme', sans-serif;
-      font-size: clamp(21px, 6.4vw, 27px);
-      margin-bottom: 9px;
-    }
-
-    .popup-text {
-      margin-bottom: 22px;
-    }
-
-    .popup-text b {
-      color: #fff;
-      font-family: 'Amaranth', sans-serif;
-      font-size: clamp(16px, 4.8vw, 18px);
-      letter-spacing: .4px;
-      display: block;
-    }
-
-    .btn-popup {
-      width: 100%;
-      padding: 13px;
-      border: none;
-      border-radius: 12px;
-      font-family: 'Amaranth', sans-serif;
-      cursor: pointer;
-      -webkit-appearance: none;
-      appearance: none;
-      touch-action: manipulation;
-      transition: transform .18s;
-    }
-
-    .btn-popup:active { transform: scale(.95) }
-
-    .btn-join-main {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      height: 50px;
-      padding: 0 18px;
-      margin-bottom: 10px;
-      border-radius: 9px;
-      font-size: 16px;
-      font-weight: 700;
-      letter-spacing: .8px;
-      color: #fff;
-      background: linear-gradient(180deg, #1ba7ff, #0a7fd8);
-      box-shadow: 0 5px 18px rgba(0, 150, 255, .30);
-      transition: transform .18s, filter .18s;
-    }
-
-    .btn-join-main:hover { filter: brightness(1.07) }
-
-    .btn-join-main svg {
-      width: 19px;
-      height: 19px;
-      flex-shrink: 0;
-      display: block;
-    }
-
-    .btn-joined-main {
-      display: block;
-      width: 90%;          /* only the two sides are a little smaller */
-      height: 42px;        /* height stays exactly as it was */
-      padding: 0 14px;
-      margin: 0 auto;
-      background: transparent;
-      color: #aab0bd;
-      font-size: 13px;     /* text a little smaller (was 14px) */
-      border: 1px solid rgba(255, 255, 255, .14);
-      border-radius: 9px;
-      transition: color .18s, border-color .18s, transform .18s;
-    }
-
-    .btn-joined-main:hover {
-      color: #fff;
-      border-color: rgba(255, 255, 255, .32);
-    }
-
-    .site-footer {
-      text-align: center;
-      padding: 10px 10px 4px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      animation: fadeUp .5s ease .2s both;
-    }
-
-    .footer-divider {
-      width: 32px;
-      height: 1.5px;
-      background: rgba(255, 255, 255, .16);
-      border-radius: 1px;
-      margin-bottom: 8px;
-    }
-
-    .footer-made {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      color: #8892a0;
-      font-size: 12px;
-      font-weight: 500;
-      letter-spacing: .2px;
-      font-family: 'Alata', sans-serif;
-    }
-
-    .heart-icon {
-      width: 14px;
-      height: 14px;
-      flex-shrink: 0;
-    }
-
-    @media (max-width: 360px) {
-      .header        { font-size: 18px }
-      .popup-box     { padding: 24px 16px 16px }
-      .action-button { padding: 13px; font-size: 13px }
-      .info-card     { padding: 14px 13px }
-      .panel         { padding: 11px; border-radius: 24px }
-      .promo-card    { padding: 11px 12px 11px 11px }
-      .promo-title   { font-size: 13px }
-    }
-
-    @media (min-width: 500px) {
-      body {
-        padding: 16px;
-        padding-bottom: max(16px, env(safe-area-inset-bottom));
-      }
-    }
-
-    @media (min-width: 768px) {
-      body { padding: 24px 20px; }
-
-      .container {
-        max-width: 760px;
-        max-width: min(1200px, max(680px, calc((100vh - 170px) * 1.7778)));
-        gap: 16px;
-      }
-
-      .card          { padding: 18px 26px; border-radius: 18px; }
-      .header        { font-size: 27px; }
-      .bell-container { width: 44px; height: 44px; }
-      .bell-svg      { width: 21px; height: 21px; }
-      .video-wrapper { border-radius: 18px; }
-
-      .panel         { padding: 18px; gap: 18px; border-radius: 32px; }
-      .info-card     { padding: 22px 24px; border-radius: 24px; gap: 16px; }
-      .action-title span { font-size: .95rem; }
-
-      .join-banner   { max-width: 640px; }
-      .btn-row       { flex-direction: row; gap: 14px; }
-      .btn-row .action-button { flex: 1; }
-      .action-button { padding: 15px 18px; font-size: 15px; cursor: pointer; }
-      .action-button:hover { transform: translateY(-1px); filter: brightness(1.07); }
-
-      .promo-box     { padding: 16px; }
-      .promo-card    { padding: 14px 20px 14px 14px; gap: 16px; }
-      .promo-ico     { width: 48px; height: 48px; border-radius: 15px; }
-      .promo-title   { font-size: 15.5px; }
-      .promo-sub     { font-size: 13px; }
-      .promo-go      { width: 34px; height: 34px; }
-
-      .site-footer   { padding-top: 14px; }
-      .footer-made   { font-size: 13px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *,
-      *::before,
-      *::after {
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .01ms !important;
-      }
-    }
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    :root{--page-bg:#0a0d16;--page-glow:rgba(255,110,60,.14);--video-border:rgba(0,191,255,.55);--panel-bg:linear-gradient(180deg,#0e121d,#0b0e17);--follow-card-bg:linear-gradient(180deg,#151c2c,#0f1523);--follow-card-border:#2a3550;--id-card-bg:linear-gradient(135deg,#0ea5e9,#1e3a8a);--id-card-shadow:rgba(14,165,233,.30);--whatsapp-bg:linear-gradient(135deg,#25d366,#16a34a);--telegram-bg:linear-gradient(135deg,#229ff2,#0b5ad9);--getid-btn-bg:#a3e635;--getid-btn-text:#142400;--text-strong:#f2f5f8;--text-muted:#a9b6cc;--text-faint:#8892a0}
+    html[data-site-mode="light"]{--page-bg:#eef1f6;--page-glow:rgba(255,122,61,.10);--panel-bg:linear-gradient(180deg,#ffffff,#eef1f6);--follow-card-bg:linear-gradient(180deg,#ffffff,#eef2f7);--follow-card-border:#d7dce6;--text-strong:#151a22;--text-muted:#4d5865;--text-faint:#5b6472}
+    html{color-scheme:dark}html[data-site-mode="light"]{color-scheme:light}
+    body,.panel,.join-card,.getid-card,.footer-made,.footer-divider{transition:background-color .4s ease,background .4s ease,border-color .4s ease,color .4s ease}
+    button,input,textarea,select{font:inherit;color:inherit}
+    html{-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+    body{background-color:var(--page-bg);background-image:radial-gradient(ellipse 85% 360px at 50% 0,var(--page-glow),transparent 72%);background-repeat:no-repeat;color:var(--text-strong);font-family:'Alata',sans-serif;display:flex;justify-content:center;padding:10px;padding-bottom:max(10px,env(safe-area-inset-bottom));min-height:100vh;min-height:100dvh;-webkit-tap-highlight-color:transparent}
+    .container{width:100%;max-width:500px;display:flex;flex-direction:column;gap:11px;animation:fadeUp .48s ease both}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    .card{background:var(--id-card-bg);border-radius:15px;padding:15px 18px;color:#fff;text-align:center;box-shadow:0 8px 22px var(--id-card-shadow);position:relative}
+    .header-content{display:flex;align-items:center;justify-content:center;position:relative}
+    .header{font-size:19px;font-weight:700;font-family:'Acme',sans-serif;letter-spacing:.2px;flex:1;text-align:center;word-break:break-word;padding:0 56px 0 12px}
+    .theme-switch{position:absolute;right:0;top:50%;transform:translateY(-50%);width:52px;height:28px;border-radius:999px;border:none;padding:0;cursor:pointer;overflow:hidden;flex-shrink:0;background:linear-gradient(135deg,#0b1026,#1b2347);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);transition:background .5s ease;-webkit-user-select:none;user-select:none}
+    .theme-switch[data-theme="light"]{background:linear-gradient(135deg,#8ecbff,#ffe29a)}
+    .ts-stars{position:absolute;inset:0;opacity:1;transition:opacity .5s ease;background-image:radial-gradient(1.2px 1.2px at 20% 35%,#fff,transparent),radial-gradient(1.2px 1.2px at 32% 70%,#fff,transparent),radial-gradient(1px 1px at 12% 60%,#fff,transparent)}
+    .theme-switch[data-theme="light"] .ts-stars{opacity:0}
+    .ts-thumb{position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#1b2347;display:flex;align-items:center;justify-content:center;transition:transform .4s cubic-bezier(.68,-0.4,.3,1.4),background .4s ease;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+    .theme-switch[data-theme="light"] .ts-thumb{transform:translateX(24px);background:#ffd76b}
+    .ts-thumb svg{position:absolute;width:13px;height:13px;transition:opacity .3s ease,transform .3s ease}
+    .ts-moon{opacity:1;color:#cfd6ff}.ts-sun{opacity:0;color:#7a4a00;transform:scale(.6)}
+    .theme-switch[data-theme="light"] .ts-moon{opacity:0;transform:scale(.6)}
+    .theme-switch[data-theme="light"] .ts-sun{opacity:1;transform:scale(1)}
+    .video-wrapper{background:#000;border-radius:15px;overflow:hidden;position:relative;padding-top:56.25%;box-shadow:0 0 0 2px var(--video-border),0 0 10px rgba(0,191,255,.10)}
+    @media(max-width:480px){.video-wrapper{padding-top:80%}}
+    .video-wrapper iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+    .player-loading{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#0b0e14;border-radius:inherit}
+    .player-spinner{width:34px;height:34px;border-radius:50%;border:3px solid rgba(255,255,255,.15);border-top-color:#00bfff;animation:spin .8s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .player-loading span{font-size:12px;color:#9fb3c8;letter-spacing:.4px}
+    .error-box{display:none;background:linear-gradient(135deg,#ff4d4d,#cc0000);color:#fff;padding:22px;border-radius:13px;font-weight:600;text-align:center;font-size:15px}
+    .panel{background:var(--panel-bg);border:none;border-radius:28px;padding:14px;display:flex;flex-direction:column;gap:14px}
+    .info-card{border-radius:22px;padding:16px 16px;display:flex;flex-direction:column;align-items:center;gap:12px}
+    .join-card{background:var(--follow-card-bg);border:2px solid var(--follow-card-border)}
+    .getid-card{background:var(--follow-card-bg);border:2px solid var(--follow-card-border)}
+    .earn-row{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%}
+    .earn-text{min-width:0;flex:1;font-size:.78rem;font-weight:700;letter-spacing:.01em;color:var(--text-strong);overflow-wrap:anywhere;transition:color .4s ease}
+    .earn-btn{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:34px;padding:0 13px;border-radius:10px;background:var(--getid-btn-bg);color:var(--getid-btn-text);font-family:inherit;font-size:.72rem;font-weight:800;letter-spacing:.01em;text-decoration:none;animation:earnPulse 2.2s ease-in-out infinite;transition:transform .18s ease}
+    .earn-btn svg{width:15px;height:15px;flex-shrink:0}.earn-btn:active{transform:scale(.97)}
+    @keyframes earnPulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--getid-btn-bg) 55%,transparent)}55%{box-shadow:0 0 0 10px color-mix(in srgb,var(--getid-btn-bg) 0%,transparent)}}
+    @media(max-width:380px){.earn-row{flex-wrap:wrap}.earn-text{flex:1 1 100%}.earn-btn{width:100%;justify-content:center}}
+    .poster-wrap{position:relative;width:100%}
+    .poster-link{display:block;width:100%;aspect-ratio:16/5;max-height:300px;border-radius:16px;overflow:hidden;background:var(--follow-card-bg);border:1px solid var(--follow-card-border);animation:posterGlow 3.4s ease-in-out infinite;transition:border-color .22s ease;-webkit-tap-highlight-color:transparent}
+    .poster-link:hover{border-color:rgba(255,255,255,.24)}
+    html[data-site-mode="light"] .poster-link:hover{border-color:rgba(12,18,28,.3)}
+    .poster-link img{display:block;width:100%;height:100%;object-fit:cover}
+    @keyframes posterGlow{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}50%{box-shadow:0 0 22px 2px rgba(255,255,255,.14)}}
+    .poster-close{position:absolute;top:6px;right:6px;z-index:3;width:24px;height:24px;display:flex;align-items:center;justify-content:center;padding:0;border-radius:50%;background:rgba(8,10,14,.55);border:1px solid rgba(255,255,255,.26);color:rgba(255,255,255,.9);cursor:pointer;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);transition:background .2s ease,border-color .2s ease,color .2s ease}
+    .poster-close:hover{background:rgba(8,10,14,.85);border-color:rgba(255,255,255,.45);color:#ffffff}
+    .poster-close svg{width:12px;height:12px}
+    .poster-restore{display:none;align-items:center;gap:5px;margin:7px 0 0 auto;min-height:22px;padding:1px 10px;border-radius:999px;background:var(--follow-card-bg);border:1px solid var(--follow-card-border);color:var(--text-muted);font-family:inherit;font-size:.62rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:color .2s ease,border-color .2s ease}
+    .poster-restore.on{display:inline-flex;width:max-content}
+    .poster-restore:hover{color:var(--text-strong);border-color:#38DCFF}
+    .poster-restore svg{width:12px;height:12px}
+    .action-title{display:flex;align-items:center;justify-content:center;gap:7px}
+    .action-title span{font-weight:500;color:var(--text-muted);font-size:.83rem;transition:color .4s ease}
+    .action-button{font-family:inherit;line-height:1.25;display:flex;align-items:center;justify-content:center;gap:9px;padding:14px 16px;border-radius:12px;font-size:14px;font-weight:600;text-decoration:none;cursor:pointer;border:none;width:100%;-webkit-user-select:none;user-select:none;-webkit-appearance:none;appearance:none;touch-action:manipulation;transition:transform .22s,box-shadow .22s;background:linear-gradient(135deg,#43a047,#2e7d32);color:#fff}
+    .action-button:active{transform:scale(.97)}
+    .btn-whatsapp{background:var(--whatsapp-bg)!important;color:#fff!important;text-shadow:0 1px 1px rgba(0,0,0,.22);box-shadow:0 4px 14px rgba(37,211,102,.25)}
+    .btn-telegram{background:var(--telegram-bg)!important;color:#fff!important;text-shadow:0 1px 1px rgba(0,0,0,.22);box-shadow:0 4px 14px rgba(34,159,242,.28)}
+    .btn-row{display:flex;flex-direction:column;gap:11px;width:100%}
+    .popup-overlay{position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(3,5,9,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:none;align-items:center;justify-content:center;padding:20px;z-index:9999;overflow-y:auto;-webkit-overflow-scrolling:touch}
+    .popup-box{width:100%;max-width:320px;margin:auto;background:#1b1f29;border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:28px 18px 18px;text-align:center;position:relative;overflow:hidden;box-shadow:0 26px 70px rgba(0,0,0,.8);animation:popIn .32s ease both}
+    @keyframes popIn{from{opacity:0;transform:scale(.92) translateY(12px)}to{opacity:1;transform:none}}
+    .popup-topbar{position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#ff8c2e 0%,#ffb84d 34%,#35d97a 68%,#25d366 100%)}
+    .popup-close{position:absolute;top:10px;right:10px;width:32px;height:32px;padding:0;border:1px solid rgba(255,255,255,.14);border-radius:50%;background:#262b37;color:#d6dce8;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:2;-webkit-user-select:none;user-select:none;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:background .18s,color .18s,transform .18s}
+    .popup-close::after{content:'';position:absolute;top:-7px;right:-7px;bottom:-7px;left:-7px}
+    .popup-close:hover{background:#2e3442;color:#ffffff}
+    .popup-close:active{transform:scale(.9)}
+    .popup-close:focus-visible{outline:2px solid #38DCFF;outline-offset:2px}
+    .popup-close svg{display:block;width:13px;height:13px;flex-shrink:0;pointer-events:none}
+    .popup-title{font-family:'Acme',sans-serif;font-size:clamp(20px,6.2vw,24px);color:#ffffff;line-height:1.45;letter-spacing:-0.01em;margin-top:6px;margin-bottom:9px;transition:color .3s ease}
+    .popup-text{margin-bottom:22px}
+    .popup-text b{color:#c7cfdb;font-family:'Amaranth',sans-serif;font-size:clamp(12px,3.6vw,13.5px);letter-spacing:.4px;display:block}
+    .btn-popup{width:100%;padding:13px;border:none;border-radius:12px;font-family:'Amaranth',sans-serif;cursor:pointer;-webkit-appearance:none;appearance:none;touch-action:manipulation;transition:transform .18s}
+    .btn-popup:active{transform:scale(.95)}
+    .btn-join-main{display:flex;align-items:center;justify-content:center;gap:10px;height:50px;padding:0 18px;margin-bottom:9px;border-radius:12px;font-size:16px;font-weight:800;letter-spacing:.3px;box-shadow:0 12px 28px rgba(0,0,0,.35);transition:transform .18s,filter .18s}
+    .btn-join-main:hover{filter:brightness(.94)}
+    .continue-watching-btn{display:flex;align-items:center;justify-content:center;width:100%;line-height:1.2;font-size:13px;padding:9px 20px;background:#262b37;color:#c7cfdb;font-weight:600;border:1px solid rgba(255,255,255,.08);border-radius:12px;transition:color .18s,background .18s,transform .18s}
+    .continue-watching-btn:hover{color:#ffffff;background:#2c3240}
+    .site-footer{text-align:center;padding:10px 10px 4px;display:flex;flex-direction:column;align-items:center;animation:fadeUp .5s ease .2s both}
+    .footer-divider{width:32px;height:1.5px;background:rgba(255,255,255,.16);border-radius:1px;margin-bottom:8px}
+    html[data-site-mode="light"] .footer-divider{background:rgba(12,18,28,.16)}
+    .footer-made{display:flex;align-items:center;gap:6px;color:var(--text-faint);font-size:12px;font-weight:500;letter-spacing:.2px;font-family:'Alata',sans-serif}
+    .heart-icon{width:14px;height:14px;flex-shrink:0}
+    @media(max-width:360px){.header{font-size:17px}.popup-box{padding:24px 16px 16px}.action-button{padding:13px;font-size:13px}.info-card{padding:14px 13px}.panel{padding:11px;border-radius:24px}}
+    @media(min-width:500px){body{padding:16px;padding-bottom:max(16px,env(safe-area-inset-bottom))}}
+    @media(min-width:768px){body{padding:24px 20px}.container{max-width:760px;max-width:min(1200px,max(680px,calc((100vh - 170px) * 1.7778)));gap:16px}.card{padding:18px 26px;border-radius:18px}.header{font-size:25px;padding:0 66px 0 14px}.theme-switch{width:58px;height:31px}.ts-thumb{width:25px;height:25px}.theme-switch[data-theme="light"] .ts-thumb{transform:translateX(27px)}.video-wrapper{border-radius:18px}.panel{padding:18px;gap:18px;border-radius:32px}.info-card{padding:22px 24px;border-radius:24px;gap:16px}.action-title span{font-size:.95rem}.btn-row{flex-direction:row;gap:14px}.btn-row .action-button{flex:1}.action-button{padding:15px 18px;font-size:15px;cursor:pointer}.action-button:hover{transform:translateY(-1px);filter:brightness(1.07)}.site-footer{padding-top:14px}.footer-made{font-size:13px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
   </style>
 </head>
-
 <body>
-
   <div class="popup-overlay" id="popup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
     <div class="popup-box">
+      <span class="popup-topbar" aria-hidden="true"></span>
       <button class="popup-close" id="popupClose" type="button" aria-label="Close Popup">
-        <svg viewBox="0 0 12 12" fill="none" aria-hidden="true">
-          <line x1="2.5" y1="2.5" x2="9.5" y2="9.5" stroke="#FFCC00" stroke-width="2" stroke-linecap="round"/>
-          <line x1="9.5" y1="2.5" x2="2.5" y2="9.5" stroke="#FFCC00" stroke-width="2" stroke-linecap="round"/>
-        </svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
       <div class="popup-title" id="popupTitle">Follow Us</div>
-      <div class="popup-text"><b>CRICKET NEWS POINT</b></div>
-<button type="button" class="btn-popup btn-join-main" id="btnJoinNow">
-  <span>JOIN NOW</span>
-</button>
-      <button type="button" class="btn-popup btn-joined-main" id="btnAlreadyJoined">Continue Watching</button>
+      <div class="popup-text"><b>CNPTV</b></div>
+      <button type="button" class="btn-popup btn-join-main" id="btnJoinNow"><span>Join Now</span></button>
+      <button type="button" class="btn-popup continue-watching-btn" id="btnAlreadyJoined">Continue Watching</button>
     </div>
   </div>
-
   <div class="container">
-
     <div class="card">
       <div class="header-content">
+        <button type="button" class="theme-switch" id="themeSwitch" data-theme="dark" aria-label="Toggle Day Night View">
+          <span class="ts-stars" aria-hidden="true"></span>
+          <span class="ts-thumb" aria-hidden="true">
+            <svg class="ts-moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="ts-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5" fill="currentColor" stroke="none"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </span>
+        </button>
         <div class="header" id="pageTitle">LOADING...</div>
-
-        <div class="bell-container" id="bellBtn" role="button" tabindex="0" aria-label="Notifications">
-          <svg class="bell-svg idle" viewBox="0 0 24 24" id="bellSvg" aria-hidden="true">
-            <path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z" />
-          </svg>
+      </div>
+    </div>
+    <div class="video-wrapper" id="videoWrapper">
+      <iframe id="videoFrame" allowfullscreen allow="autoplay;encrypted-media;picture-in-picture;fullscreen" referrerpolicy="no-referrer-when-downgrade" scrolling="no" frameborder="0" loading="eager"></iframe>
+    </div>
+    <div id="errorBox" class="error-box" role="alert"></div>
+    <div class="panel">
+      <div class="info-card getid-card" id="getidCard">
+        <div class="earn-row" id="earnRow">
+          <span class="earn-text" id="earnText">Play Now And Earn Real Cash</span>
+          <a href="#" id="getidBtn" class="earn-btn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="2.3" fill="currentColor" fill-opacity=".16" stroke="none"/><rect x="2.5" y="5.5" width="19" height="13" rx="2.3"/><circle cx="8.3" cy="12" r="2"/><path d="M12.6 10.3h7M12.6 13.7h4.6"/></svg>
+            <span>Get ID Now</span>
+          </a>
+        </div>
+        <div class="poster-wrap" id="posterWrap">
+          <button type="button" class="poster-close" id="posterClose" aria-label="Hide This Advertisement">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+          <a href="#" id="posterLink" class="poster-link" target="_blank" rel="noopener noreferrer" aria-label="Promotion">
+            <img id="posterImg" alt="" hidden>
+          </a>
+        </div>
+        <button type="button" class="poster-restore" id="posterRestore" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 12S5 5 12 5s10.5 7 10.5 7-3.5 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3"/></svg>
+          <span>Show</span>
+        </button>
+      </div>
+      <div class="info-card join-card" id="joinCard">
+        <div class="action-title">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="color:#ffcc00;width:15px;height:15px;flex-shrink:0;" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/></svg>
+          <span>Get Live Updates &amp; Match Links</span>
+        </div>
+        <div class="btn-row" id="btnRow">
+          <a href="#" id="waButton" target="_blank" rel="noopener noreferrer" class="action-button btn-whatsapp">
+            <svg fill="currentColor" viewBox="0 0 24 24" style="width:20px;height:20px;flex-shrink:0;" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <span>Join WhatsApp Channel</span>
+          </a>
+          <a href="#" id="tgButton" target="_blank" rel="noopener noreferrer" class="action-button btn-telegram">
+            <svg fill="currentColor" viewBox="0 0 448 512" style="width:20px;height:20px;flex-shrink:0;" aria-hidden="true"><path d="M446.7 98.6l-67.6 318.8c-5.1 22.5-18.4 28.1-37.3 17.5l-103-75.9-49.7 47.8c-5.5 5.5-10.1 10.1-20.7 10.1l7.4-104.9 190.9-172.5c8.3-7.4-1.8-11.5-12.9-4.1L117.8 284 16.2 252.2c-22.1-6.9-22.5-22.1 4.6-32.7L418.2 66.4c18.4-6.9 34.5 4.1 28.5 32.2z"/></svg>
+            <span>Join Telegram Channel</span>
+          </a>
         </div>
       </div>
     </div>
-
-    <div class="video-wrapper" id="videoWrapper">
-      <iframe id="videoFrame" allowfullscreen allow="autoplay;encrypted-media;picture-in-picture;fullscreen"
-        referrerpolicy="no-referrer-when-downgrade" scrolling="no" frameborder="0" loading="eager"></iframe>
-    </div>
-    <div id="errorBox" class="error-box" role="alert"></div>
-
-    <div class="panel">
-
-    <div class="info-card join-card">
-      <div class="action-title">
-        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
-          style="color:#ffcc00;width:15px;height:15px;flex-shrink:0;" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-            d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
-        </svg>
-        <span>Get Live Updates &amp; Matchs Links</span>
-      </div>
-
-      <a href="#" id="bannerLink" class="join-banner" target="_blank" rel="noopener noreferrer" aria-label="Join">
-        <img id="bannerImg" alt="" hidden>
-      </a>
-
-      <div class="btn-row">
-      <a href="#" id="waButton" target="_blank" rel="noopener noreferrer" class="action-button btn-whatsapp">
-        <svg fill="currentColor" viewBox="0 0 24 24" style="width:20px;height:20px;flex-shrink:0;" aria-hidden="true">
-          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-        </svg>
-        <span>Chat on WhatsApp</span>
-      </a>
-
-      <a href="#" id="tgButton" target="_blank" rel="noopener noreferrer" class="action-button btn-telegram">
-        <svg fill="currentColor" viewBox="0 0 448 512" style="width:20px;height:20px;flex-shrink:0;" aria-hidden="true">
-          <path d="M446.7 98.6l-67.6 318.8c-5.1 22.5-18.4 28.1-37.3 17.5l-103-75.9-49.7 47.8c-5.5 5.5-10.1 10.1-20.7 10.1l7.4-104.9 190.9-172.5c8.3-7.4-1.8-11.5-12.9-4.1L117.8 284 16.2 252.2c-22.1-6.9-22.5-22.1 4.6-32.7L418.2 66.4c18.4-6.9 34.5 4.1 28.5 32.2z" />
-        </svg>
-        <span>Join Telegram Channel</span>
-      </a>
-      </div>
-    </div>
-
-    <div class="info-card promo-box">
-    <a href="#" id="promoButton" class="promo-card" target="_blank" rel="noopener noreferrer"
-      aria-label="Send an inquiry for your own link or promotion">
-      <span class="promo-ico">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-          stroke-linejoin="round" aria-hidden="true">
-          <path d="M3 10v4a1 1 0 0 0 1 1h2l7 4V5L6 9H4a1 1 0 0 0-1 1z" fill="currentColor" fill-opacity=".22" />
-          <path d="M7 15.4 8.1 19.5h2.1" />
-          <path d="M16.4 9.4a3.8 3.8 0 0 1 0 5.2" />
-          <path d="M19 6.9a7.4 7.4 0 0 1 0 10.2" />
-        </svg>
-      </span>
-      <span class="promo-txt">
-        <span class="promo-title">Want Your Own Live Link Or Promotion&nbsp;?</span>
-        <span class="promo-sub">Click Here to Contact Us</span>
-      </span>
-      <span class="promo-go" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
-          stroke-linejoin="round">
-          <path d="m9 5 7 7-7 7" />
-        </svg>
-      </span>
-    </a>
-    </div>
-
-    </div>
-
     <footer class="site-footer">
       <div class="footer-divider"></div>
-      <div class="footer-made">
-        Made For You
-        <svg id="heartIcon" class="heart-icon" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 21s-7.5-4.6-10.1-9.1C.4 9.1 1.4 5.6 4.6 4.5c2-.7 4.1 0 5.4 1.8L12 8.4l2-2.1c1.3-1.8 3.4-2.5 5.4-1.8 3.2 1.1 4.2 4.6 2.7 7.4C19.5 16.4 12 21 12 21z" />
-        </svg>
+      <div class="footer-made">Made For You
+        <svg id="heartIcon" class="heart-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-10.1-9.1C.4 9.1 1.4 5.6 4.6 4.5c2-.7 4.1 0 5.4 1.8L12 8.4l2-2.1c1.3-1.8 3.4-2.5 5.4-1.8 3.2 1.1 4.2 4.6 2.7 7.4C19.5 16.4 12 21 12 21z"/></svg>
       </div>
     </footer>
-
   </div>
-
   <script>
     'use strict';
-
-    var SITE_NAME       = 'Cricket News Point';
-    var JOIN_LINK       = 'https://t.me/+ipBHchaWCkRmNDdl';
+    var SITE_NAME       = 'CnpTV';
+    var JOIN_LINK       = '';
     var POPUP_JOIN_LINK = 'https://whatsapp.com/channel/0029VbBjdsD9Bb63qmSGBY2f';
-    var BANNER_LINK     = 'http://www.Balaji99.life';
-    var BANNER_IMG_URL  = '/balaji99.jpg';
-    var WHATSAPP_LINK   = 'https://w.app/balajinew1';
-    var PROMO_LINK      = 'https://t.me/CnpCare_Bot';
-    var DATA_SOURCE_URL = 'https://sonujson-v7.pages.dev/loura.json';
-    var POPUNDER_AD_URL = 'https://capitalhospitals.org/1/2a1aa6764f2ac5eca6a9750b10d1d164';
-    var BELL_AD_URL     = '';
-
-    var JOIN_SCHEMES = [
-      { bg: 'linear-gradient(135deg,#43a047,#2e7d32)', color: '#fff',    shadow: 'rgba(67,160,71,.40)' },
-      { bg: 'linear-gradient(90deg,#1bcc26,#17b823)',  color: '#fff',    shadow: 'rgba(27,204,38,.38)' },
-      { bg: 'linear-gradient(90deg,#11f7e0,#0dcaba)',  color: '#003d36', shadow: 'rgba(17,247,224,.38)' },
-      { bg: 'linear-gradient(90deg,#ffd60a,#ffb703)',  color: '#3d2b00', shadow: 'rgba(255,190,10,.42)' },
-      { bg: 'linear-gradient(90deg,#ff5fa2,#ff2d78)',  color: '#fff',    shadow: 'rgba(255,93,162,.38)' },
-      { bg: 'linear-gradient(90deg,#8e5bff,#6a35ff)',  color: '#fff',    shadow: 'rgba(142,91,255,.38)' }
-    ];
-    var joinScheme = JOIN_SCHEMES[Math.floor(Math.random() * JOIN_SCHEMES.length)];
-
-    var HEART_COLORS = ['#ff4d6d', '#ff006e', '#f72585', '#ff8fa3', '#ffd60a', '#06d6a0', '#4cc9f0', '#9b5de5', '#ff9e00', '#ff5fa2'];
-
+    var WHATSAPP_LINK   = 'https://whatsapp.com/channel/0029VbBjdsD9Bb63qmSGBY2f';
+    var GETID_TEXT      = '';
+    var GETID_LINK      = '';
+    var POSTER_LINK     = '';
+    var POSTER_IMG_URL  = '';
+    var DATA_SOURCE_URL = 'https://sonujson-v8.pages.dev/loura.json';
+    var POPUNDER_AD_URL = 'https://capitalhospitals.org/1/c0f84272fa3cf27a008b7fd4137327e1';
+    var JOIN_COLORS = ['#19F511','#38DCFF','#A3E635'];
+    var JOIN_TEXT_COLOR = '#2A1A00';
+    var joinColor = JOIN_COLORS[Math.floor(Math.random() * JOIN_COLORS.length)];
+    var HEART_COLORS = ['#ff4d6d','#ff006e','#f72585','#ff8fa3','#ffd60a','#06d6a0','#4cc9f0','#9b5de5','#ff9e00','#ff5fa2'];
     var dataPromise = null;
-
     function fetchDataOnce() {
       var sep = DATA_SOURCE_URL.indexOf('?') === -1 ? '?' : '&';
-      return fetch(DATA_SOURCE_URL + sep + '_=' + Date.now(), { cache: 'no-store' })
+      var controller = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+      var timer = controller ? setTimeout(function () { controller.abort(); }, 10000) : null;
+      return fetch(DATA_SOURCE_URL + sep + '_=' + Date.now(), {cache: 'no-store', signal: controller ? controller.signal : undefined})
         .then(function (r) { return r.ok ? r.json() : null; })
-        .catch(function () { return null; });
+        .catch(function () { return null; })
+        .then(function (result) { if (timer) clearTimeout(timer); return result; });
     }
-
-    function prefetchData() {
-      if (dataPromise) return dataPromise;
-      dataPromise = fetchDataOnce().then(function (d) {
+    var DATA_MAX_ATTEMPTS = 6;
+    var DATA_RETRY_DELAYS = [600,1000,1500,2200,3000];
+    function fetchDataWithRetries(attempt) {
+      attempt = attempt || 1;
+      return fetchDataOnce().then(function (d) {
         if (d) return d;
-        return new Promise(function (res) { setTimeout(res, 800); }).then(fetchDataOnce);
+        if (attempt >= DATA_MAX_ATTEMPTS) return null;
+        var delay = DATA_RETRY_DELAYS[attempt - 1] || 3000;
+        return new Promise(function (res) { setTimeout(res, delay); }).then(function () { return fetchDataWithRetries(attempt + 1); });
       });
-      return dataPromise;
     }
-
+    function prefetchData() { if (dataPromise) return dataPromise; dataPromise = fetchDataWithRetries(1); return dataPromise; }
     prefetchData();
-
     var popunderState = 'idle';
     var popunderRetryCount = 0;
     var popunderRetryTimer = null;
-    var popunderRetryDelays = [500, 1500];
+    var popunderRetryDelays = [500,1500];
     var initialPopupClosed = false;
-
     function isMobileDevice() {
       var ua = navigator.userAgent || navigator.vendor || '';
       if (/android|iphone|ipad|ipod|iemobile|blackberry|opera mini|mobile/i.test(ua)) return true;
       if (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) return true;
       return false;
     }
-
     function startPopunder() {
       if (!POPUNDER_AD_URL) return;
       if (!initialPopupClosed) return;
       if (popunderState === 'loading' || popunderState === 'ready') return;
       if (navigator.onLine === false) return;
-
       clearTimeout(popunderRetryTimer);
       popunderRetryTimer = null;
       popunderState = 'loading';
-
       var adScript = document.createElement('script');
       adScript.setAttribute('data-cfasync', 'false');
       adScript.setAttribute('fetchpriority', 'high');
       adScript.async = true;
-
-      adScript.onload = function () {
-        popunderState = 'ready';
-        adScript.onload = adScript.onerror = null;
-      };
-
+      adScript.onload = function () { popunderState = 'ready'; adScript.onload = adScript.onerror = null; };
       adScript.onerror = function () {
         adScript.onload = adScript.onerror = null;
         if (adScript.parentNode) adScript.parentNode.removeChild(adScript);
@@ -912,452 +254,230 @@
           popunderRetryTimer = setTimeout(startPopunder, popunderRetryDelays[popunderRetryCount++]);
         }
       };
-
       adScript.src = POPUNDER_AD_URL;
       document.body.appendChild(adScript);
     }
-
     document.addEventListener('visibilitychange', function () {
       if (document.visibilityState !== 'visible') return;
       if (popunderState !== 'failed') return;
-      popunderRetryCount = 0;
-      startPopunder();
+      popunderRetryCount = 0; startPopunder();
     }, false);
-
-    window.addEventListener('pageshow', function (e) {
-      if (!e.persisted) return;
-      window.location.reload();
-    }, false);
-
+    window.addEventListener('pageshow', function (e) { if (!e.persisted) return; window.location.reload(); }, false);
     window.addEventListener('online', function () {
       if (popunderState === 'loading' || popunderState === 'ready') return;
-      popunderRetryCount = 0;
-      startPopunder();
+      popunderRetryCount = 0; startPopunder();
     }, false);
-
     var popupClosing = false;
-
     function openTab(url) {
       if (!url) return;
       var a = document.createElement('a');
-      a.href = url;
-      a.target = '_blank';
-      a.rel = 'noopener noreferrer';
-      document.body.appendChild(a);
-      a.click();
+      a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      document.body.appendChild(a); a.click();
       setTimeout(function () { if (a.parentNode) a.parentNode.removeChild(a); }, 150);
     }
-
+    function openPopup() { var popup = document.getElementById('popup'); if (popup) popup.style.display = 'flex'; }
     function closePopup() {
       var popup = document.getElementById('popup');
       if (!popup || popupClosing || popup.style.display === 'none') return;
       popupClosing = true;
-      popup.style.transition = 'opacity .2s';
-      popup.style.opacity = '0';
-      popup.style.pointerEvents = 'none';
+      popup.style.transition = 'opacity .2s'; popup.style.opacity = '0'; popup.style.pointerEvents = 'none';
       popup.setAttribute('aria-hidden', 'true');
-      setTimeout(function () {
-        popup.style.display = 'none';
-        popupClosing = false;
-        initialPopupClosed = true;
-        startPopunder();
-      }, 220);
+      setTimeout(function () { popup.style.display = 'none'; popupClosing = false; initialPopupClosed = true; startPopunder(); }, 220);
     }
-
     function joinNow() {
-      if (isMobileDevice()) {
-        window.location.href = POPUP_JOIN_LINK;
-      } else {
-        openTab(POPUP_JOIN_LINK);
-      }
+      if (isMobileDevice()) { window.location.href = POPUP_JOIN_LINK; } else { openTab(POPUP_JOIN_LINK); }
       closePopup();
     }
-
-    function alreadyJoined() {
-      closePopup();
-    }
-
+    function alreadyJoined() { closePopup(); }
     function applyRandomHeartColor() {
-      var heart = document.getElementById('heartIcon');
-      if (!heart) return;
+      var heart = document.getElementById('heartIcon'); if (!heart) return;
       heart.style.fill = HEART_COLORS[Math.floor(Math.random() * HEART_COLORS.length)];
     }
-
-    function addShimmer() {
-      var wrapper = document.getElementById('videoWrapper');
-      if (!wrapper) return;
-
-      var shimmer = document.createElement('div');
-      shimmer.id = 'iframeShimmer';
-      shimmer.setAttribute('aria-hidden', 'true');
-      shimmer.style.cssText = [
-        'position:absolute', 'top:0', 'right:0', 'bottom:0', 'left:0', 'border-radius:inherit',
-        'background:#16223a', 'animation:shimmerPulse 1.2s ease-in-out infinite alternate',
-        'z-index:2', 'pointer-events:none'
-      ].join(';');
-
-      if (!document.getElementById('shimmerStyle')) {
-        var st = document.createElement('style');
-        st.id = 'shimmerStyle';
-        st.textContent = '@keyframes shimmerPulse{from{opacity:.55}to{opacity:1}}';
-        document.head.appendChild(st);
-      }
-
+    function addLoader() {
+      var wrapper = document.getElementById('videoWrapper'); if (!wrapper) return;
+      var loader = document.createElement('div');
+      loader.id = 'playerLoader'; loader.className = 'player-loading'; loader.setAttribute('aria-hidden', 'true');
+      var spinner = document.createElement('div'); spinner.className = 'player-spinner';
+      var label = document.createElement('span'); label.textContent = 'Loading Stream...';
+      loader.appendChild(spinner); loader.appendChild(label);
       wrapper.style.position = 'relative';
-      wrapper.insertBefore(shimmer, wrapper.firstChild);
+      wrapper.insertBefore(loader, wrapper.firstChild);
     }
-
-    function removeShimmer() {
-      var s = document.getElementById('iframeShimmer');
-      if (s && s.parentNode) s.parentNode.removeChild(s);
-    }
-
+    function removeLoader() { var s = document.getElementById('playerLoader'); if (s && s.parentNode) s.parentNode.removeChild(s); }
     var currentStreamId = '';
-
     function showError(title, message) {
       var wrapper = document.getElementById('videoWrapper');
       var titleEl = document.getElementById('pageTitle');
       var errBox = document.getElementById('errorBox');
-      removeShimmer();
+      removeLoader();
       if (wrapper) wrapper.style.display = 'none';
-      if (errBox) {
-        errBox.textContent = message;
-        errBox.style.display = 'block';
-      }
+      if (errBox) { errBox.textContent = message; errBox.style.display = 'block'; }
       if (titleEl) titleEl.textContent = title;
     }
-
     function isSafeFrameUrl(url) {
       return typeof url === 'string' && url.trim() !== '' && !/^\s*(javascript|data|vbscript):/i.test(url);
     }
-
     function findStream(data, candidates) {
       if (!data || !Array.isArray(data.iframes)) return null;
-
       var index = {};
       for (var i = 0; i < data.iframes.length; i++) {
         var item = data.iframes[i];
         if (!item || item.id === undefined || item.id === null) continue;
         var key = 'k_' + String(item.id).trim().toLowerCase();
-        if (Object.prototype.hasOwnProperty.call(index, key) && window.console) {
-          console.warn('Duplicate stream id in JSON: "' + item.id + '" - the LAST entry is used.');
-        }
         index[key] = item;
       }
-
       for (var j = 0; j < candidates.length; j++) {
         var want = 'k_' + candidates[j].toLowerCase();
         if (Object.prototype.hasOwnProperty.call(index, want)) return index[want];
       }
       return null;
     }
-
     function loadStream(candidates) {
       var frame = document.getElementById('videoFrame');
       var titleEl = document.getElementById('pageTitle');
-
       if (!candidates.length) {
         showError('NO STREAM SELECTED', 'This link has no stream ID. Please open the full link exactly as it was shared.');
         return;
       }
-
-      addShimmer();
-
+      addLoader();
       prefetchData().then(function (data) {
-        if (!data) {
-          showError('CONNECTION ERROR', 'We couldn\u2019t load the stream list. Please check your internet connection and refresh the page.');
-          return;
-        }
-
+        if (!data) { showError('CONNECTION ERROR', 'We couldn\u2019t load the stream list. Please check your internet connection and refresh the page.'); return; }
         var found = findStream(data, candidates);
-
         if (found && isSafeFrameUrl(found.iframeSrc)) {
           var streamName = String(found.name || '').trim() || 'Live Stream';
           currentStreamId = String(found.id).trim();
-
-          frame.addEventListener('load', function onLoad() {
-            frame.removeEventListener('load', onLoad);
-            removeShimmer();
-          });
-
-          frame.addEventListener('error', function onErr() {
-            frame.removeEventListener('error', onErr);
-            removeShimmer();
-          });
-
-          setTimeout(removeShimmer, 12000);
-
+          frame.addEventListener('load', function onLoad() { frame.removeEventListener('load', onLoad); removeLoader(); });
+          frame.addEventListener('error', function onErr() { frame.removeEventListener('error', onErr); removeLoader(); });
+          setTimeout(removeLoader, 12000);
           frame.src = found.iframeSrc;
           if (titleEl) titleEl.textContent = streamName;
-          document.title = streamName + ' \u2013 ' + SITE_NAME;
+          document.title = streamName + ' - ' + SITE_NAME;
         } else {
           showError('STREAM NOT FOUND', 'We couldn\u2019t find this stream. The link may be incorrect or the match may have ended.');
         }
       });
     }
-
-
-      function safeDecode(v) {
-      try { return decodeURIComponent(String(v).replace(/\+/g, ' ')); }
-      catch (e) { return String(v); }
+    function safeDecode(v) {
+      try { return decodeURIComponent(String(v).replace(/\+/g, ' ')); } catch (e) { return String(v); }
     }
-
     function collectIdCandidates(query) {
-      var named = [];
-      var bare = [];
+      var named = []; var bare = [];
       var pairs = String(query || '').replace(/^[?#]+/, '').split('&');
-
       for (var i = 0; i < pairs.length; i++) {
         if (!pairs[i]) continue;
-
         var eq = pairs[i].indexOf('=');
         var key = safeDecode(eq === -1 ? pairs[i] : pairs[i].slice(0, eq)).trim().replace(/^\/+|\/+$/g, '');
         var val = eq === -1 ? '' : safeDecode(pairs[i].slice(eq + 1)).trim();
-
         if (!key) continue;
-
-        if (key.toLowerCase() === 'id') {
-          if (val) named.push(val);
-        } else if (!val) {
-          bare.push(key);
-        }
+        if (key.toLowerCase() === 'id') { if (val) named.push(val); } else if (!val) { bare.push(key); }
       }
-
       return named.concat(bare);
     }
-
     function resolveCandidates() {
       var list = collectIdCandidates(window.location.search);
       if (window.location.hash) list = list.concat(collectIdCandidates(window.location.hash));
-
-      var seen = {};
-      var out = [];
+      var seen = {}; var out = [];
       for (var i = 0; i < list.length && out.length < 12; i++) {
-        var id = list[i].slice(0, 100);
-        var k = id.toLowerCase();
+        var id = list[i].slice(0, 100); var k = id.toLowerCase();
         if (!id || seen['k_' + k]) continue;
-        seen['k_' + k] = true;
-        out.push(id);
+        seen['k_' + k] = true; out.push(id);
       }
       return out;
     }
-
-    function buildShareUrl() {
-      if (!currentStreamId) return window.location.href;
-      return window.location.protocol + '//' + window.location.host + window.location.pathname +
-             '?' + encodeURIComponent(currentStreamId);
-    }
-
-    var bellBusy = false;
-
-    function openBellLink() {
-      if (bellBusy) return;
-      bellBusy = true;
-      setTimeout(function () { bellBusy = false; }, 3000);
-
-      if (isMobileDevice()) {
-        setTimeout(function () { window.location.href = BELL_AD_URL; }, 650);
-      } else {
-        window.open(BELL_AD_URL, '_blank', 'noopener,noreferrer');
-      }
-    }
-
-    function initBell() {
-      var btn = document.getElementById('bellBtn');
-      var svg = document.getElementById('bellSvg');
-      if (!btn || !svg) return;
-
-      function ring() {
-        svg.classList.remove('idle', 'ringing');
-        void svg.offsetWidth;
-        svg.classList.add('ringing');
-        setTimeout(function () {
-          svg.classList.remove('ringing');
-          svg.classList.add('idle');
-        }, 700);
-      }
-
-      function activate() {
-        ring();
-        openBellLink();
-      }
-
-      btn.addEventListener('click', activate);
-      btn.addEventListener('keydown', function (e) {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          activate();
-        }
-      });
-    }
-
-    function copyLink(url) {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url)
-          .then(function () { showToast('Link Copied to Clipboard !!'); })
-          .catch(function () { fallbackCopy(url); });
-      } else {
-        fallbackCopy(url);
-      }
-    }
-
-    function initShareButton() {
-      var btn = document.getElementById('shareButton');
-      if (!btn) return;
-
+    function initThemeSwitch() {
+      var btn = document.getElementById('themeSwitch'); if (!btn) return;
       btn.addEventListener('click', function () {
-        var url = buildShareUrl();
-        var title = document.title;
-        var text = title + '\n\nFrom ' + SITE_NAME + '\n\nWatch Live Cricket Streaming Free in HD !!';
-
-        if (navigator.share) {
-          navigator.share({ title: title, text: text, url: url }).catch(function (err) {
-            if (err && err.name === 'AbortError') return;
-            copyLink(url);
-          });
-          return;
-        }
-
-        copyLink(url);
+        var next = btn.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+        btn.setAttribute('data-theme', next);
+        document.documentElement.setAttribute('data-site-mode', next);
       });
     }
-
-    function fallbackCopy(text) {
-      var ta = document.createElement('textarea');
-      ta.value = text;
-      ta.setAttribute('readonly', '');
-      ta.style.cssText = 'position:fixed;left:-9999px;top:-9999px;opacity:0;font-size:16px;';
-      document.body.appendChild(ta);
-      ta.focus();
-      ta.select();
-      try { ta.setSelectionRange(0, text.length); } catch (e) {}
-      try {
-        document.execCommand('copy');
-        showToast('Link Copied to Clipboard !!');
-      } catch (e) {
-        alert('Link: ' + text);
-      }
-      document.body.removeChild(ta);
-    }
-
-    function showToast(msg) {
-      var old = document.getElementById('cfcToast');
-      if (old && old.parentNode) old.parentNode.removeChild(old);
-
-      var toast = document.createElement('div');
-      toast.id = 'cfcToast';
-      toast.textContent = msg;
-      toast.style.cssText = [
-        'position:fixed',
-        'bottom:calc(20px + env(safe-area-inset-bottom,0px))',
-        'left:50%',
-        'transform:translateX(-50%) translateY(10px)',
-        'background:rgba(30,41,59,0.96)',
-        'color:#fff',
-        'padding:10px 20px',
-        'border-radius:24px',
-        'font-size:13px',
-        'font-family:inherit',
-        'font-weight:500',
-        'white-space:nowrap',
-        'z-index:9999',
-        'opacity:0',
-        'transition:opacity 0.3s,transform 0.3s',
-        'pointer-events:none'
-      ].join(';');
-
-      document.body.appendChild(toast);
-
-      requestAnimationFrame(function () {
-        requestAnimationFrame(function () {
-          toast.style.opacity = '1';
-          toast.style.transform = 'translateX(-50%) translateY(0)';
-        });
-      });
-
-      setTimeout(function () {
-        toast.style.opacity = '0';
-        toast.style.transform = 'translateX(-50%) translateY(10px)';
-        setTimeout(function () {
-          if (toast.parentNode) toast.parentNode.removeChild(toast);
-        }, 350);
-      }, 2400);
-    }
-
     function initFullscreenHandler() {
       function handleFsChange() {
-        var fsEl = document.fullscreenElement || document.webkitFullscreenElement ||
-                   document.mozFullScreenElement || document.msFullscreenElement;
+        var fsEl = document.fullscreenElement || document.webkitFullscreenElement || document.mozFullScreenElement || document.msFullscreenElement;
         var orientation = window.screen && screen.orientation;
         if (!orientation) return;
-
         try {
-          if (fsEl) {
-            var p = orientation.lock && orientation.lock('landscape');
-            if (p && typeof p.catch === 'function') p.catch(function () {});
-          } else if (orientation.unlock) {
-            orientation.unlock();
-          }
+          if (fsEl) { var p = orientation.lock && orientation.lock('landscape'); if (p && typeof p.catch === 'function') p.catch(function () {}); }
+          else if (orientation.unlock) { orientation.unlock(); }
         } catch (e) {}
       }
-
       document.addEventListener('fullscreenchange', handleFsChange);
       document.addEventListener('webkitfullscreenchange', handleFsChange);
       document.addEventListener('mozfullscreenchange', handleFsChange);
       document.addEventListener('MSFullscreenChange', handleFsChange);
     }
-
+    function hasValue(v) { return typeof v === 'string' && v.trim().length > 0; }
+    function showImageLink(linkEl, imgEl, linkUrl, imgUrl) {
+      if (!linkEl || !imgEl) return;
+      linkEl.setAttribute('href', hasValue(linkUrl) ? linkUrl : '#');
+      imgEl.onerror = function () { linkEl.style.display = 'none'; };
+      imgEl.src = imgUrl; imgEl.hidden = false;
+    }
     function initJoinCard() {
-      var banner = document.getElementById('bannerLink');
-      var img = document.getElementById('bannerImg');
       var wa = document.getElementById('waButton');
       var tg = document.getElementById('tgButton');
-      if (banner) banner.setAttribute('href', BANNER_LINK);
-      if (wa) wa.setAttribute('href', WHATSAPP_LINK);
-      if (tg) tg.setAttribute('href', JOIN_LINK);
-      if (img && BANNER_IMG_URL) {
-        img.onerror = function () { if (banner) banner.style.display = 'none'; };
-        img.src = BANNER_IMG_URL;
-        img.hidden = false;
-      }
+      var btnRow = document.getElementById('btnRow');
+      var joinCard = document.getElementById('joinCard');
+      var hasWa = hasValue(WHATSAPP_LINK);
+      var hasTg = hasValue(JOIN_LINK);
+      if (hasWa && wa) { wa.setAttribute('href', WHATSAPP_LINK); } else if (wa) { wa.style.display = 'none'; }
+      if (hasTg && tg) { tg.setAttribute('href', JOIN_LINK); } else if (tg) { tg.style.display = 'none'; }
+      if (!hasWa && !hasTg && btnRow) btnRow.style.display = 'none';
+      if (!hasWa && !hasTg && joinCard) joinCard.style.display = 'none';
     }
-
-    function initPromoButton() {
-      var promo = document.getElementById('promoButton');
-      if (promo) promo.setAttribute('href', PROMO_LINK);
+    function initGetIdCard() {
+      var card = document.getElementById('getidCard');
+      var earnRow = document.getElementById('earnRow');
+      var earnText = document.getElementById('earnText');
+      var getidBtn = document.getElementById('getidBtn');
+      var posterWrap = document.getElementById('posterWrap');
+      var posterLink = document.getElementById('posterLink');
+      var posterImg = document.getElementById('posterImg');
+      var posterClose = document.getElementById('posterClose');
+      var posterRestore = document.getElementById('posterRestore');
+      var hasGetId = hasValue(GETID_LINK);
+      var hasPoster = hasValue(POSTER_IMG_URL);
+      if (hasGetId && getidBtn) {
+        getidBtn.setAttribute('href', GETID_LINK);
+        if (earnText) earnText.textContent = hasValue(GETID_TEXT) ? GETID_TEXT : '';
+      } else if (earnRow) { earnRow.style.display = 'none'; }
+      if (hasPoster) {
+        showImageLink(posterLink, posterImg, POSTER_LINK, POSTER_IMG_URL);
+        if (posterImg && posterWrap) { posterImg.onerror = function () { posterWrap.style.display = 'none'; }; }
+        if (posterClose && posterRestore && posterWrap) {
+          posterClose.addEventListener('click', function () { posterWrap.style.display = 'none'; posterRestore.hidden = false; posterRestore.classList.add('on'); });
+          posterRestore.addEventListener('click', function () { posterWrap.style.display = ''; posterRestore.hidden = true; posterRestore.classList.remove('on'); });
+        }
+      } else if (posterWrap) { posterWrap.style.display = 'none'; }
+      if (!hasGetId && !hasPoster && card) card.style.display = 'none';
     }
-
     function initPopupButtons() {
       var btnJoin = document.getElementById('btnJoinNow');
+      var title = document.getElementById('popupTitle');
+      if (title) title.style.color = joinColor;
       if (btnJoin) {
-        btnJoin.style.background = joinScheme.bg;
-        btnJoin.style.color = joinScheme.color;
-        btnJoin.style.boxShadow = '0 5px 18px ' + joinScheme.shadow;
+        btnJoin.style.background = joinColor;
+        btnJoin.style.color = JOIN_TEXT_COLOR;
         btnJoin.addEventListener('click', joinNow);
       }
-
       var btnJoined = document.getElementById('btnAlreadyJoined');
       if (btnJoined) btnJoined.addEventListener('click', alreadyJoined);
-
       var btnClose = document.getElementById('popupClose');
       if (btnClose) btnClose.addEventListener('click', closePopup);
-
-      document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' || e.key === 'Esc') closePopup();
-      });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' || e.key === 'Esc') closePopup(); });
     }
-
+    function safeRun(fn) { try { fn(); } catch (err) { if (window.console && console.error) console.error(err); } }
     document.addEventListener('DOMContentLoaded', function () {
-      initJoinCard();
-      initBell();
-      initPromoButton();
-      initFullscreenHandler();
-      applyRandomHeartColor();
-      loadStream(resolveCandidates());
+      safeRun(initJoinCard);
+      safeRun(initGetIdCard);
+      safeRun(initThemeSwitch);
+      safeRun(initFullscreenHandler);
+      safeRun(applyRandomHeartColor);
+      safeRun(function () { loadStream(resolveCandidates()); });
     });
-
-    initPopupButtons();
+    safeRun(initPopupButtons);
+    setTimeout(function () { safeRun(openPopup); }, 1000);
   </script>
 </body>
-
 </html>
