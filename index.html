@@ -22,8 +22,8 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://sonujson-v8.pages.dev">
-  <link rel="dns-prefetch" href="https://sonujson-v8.pages.dev">
+  <link rel="preconnect" href="https://sonujson-v7.pages.dev">
+  <link rel="dns-prefetch" href="https://sonujson-v7.pages.dev">
 
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" media="print" onload="this.media='all'">
@@ -50,8 +50,8 @@
       --follow-card-bg:     linear-gradient(180deg, #151c2c, #0f1523);
       --follow-card-border: #2a3550;
 
-      --id-card-bg:     linear-gradient(135deg, #0ea5e9, #1e3a8a);
-      --id-card-shadow: rgba(14, 165, 233, .30);
+      --id-card-bg:     linear-gradient(90deg, #0072FF, #0052D4);
+      --id-card-shadow: rgba(0, 114, 255, .30);
 
       --whatsapp-bg: linear-gradient(135deg, #25d366, #16a34a);
       --telegram-bg: linear-gradient(135deg, #229ff2, #0b5ad9);
@@ -449,26 +449,30 @@
     .poster-restore {
       display: none;
       align-items: center;
-      gap: 5px;
-      margin: 7px 0 0 auto;
-      min-height: 22px;
-      padding: 1px 10px;
-      border-radius: 999px;
-      background: var(--follow-card-bg);
-      border: 1px solid var(--follow-card-border);
-      color: var(--text-muted);
-      font-family: inherit;
-      font-size: .62rem;
-      font-weight: 800;
-      letter-spacing: .08em;
-      text-transform: uppercase;
+      justify-content: center;
+      margin: 8px 0 0 auto;
+      width: 28px;
+      height: 28px;
+      padding: 0;
+      border-radius: 50%;
+      background: rgba(8, 10, 14, .55);
+      border: 1px solid rgba(255, 255, 255, .26);
+      color: rgba(255, 255, 255, .9);
       cursor: pointer;
-      transition: color .2s ease, border-color .2s ease;
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+      transition: background .2s ease, border-color .2s ease, color .2s ease;
     }
 
-    .poster-restore.on { display: inline-flex; width: max-content }
-    .poster-restore:hover { color: var(--text-strong); border-color: #38DCFF }
-    .poster-restore svg { width: 12px; height: 12px }
+    .poster-restore.on { display: flex }
+
+    .poster-restore:hover {
+      background: rgba(8, 10, 14, .85);
+      border-color: rgba(255, 255, 255, .45);
+      color: #ffffff;
+    }
+
+    .poster-restore svg { width: 13px; height: 13px }
 
     .action-title {
       display: flex;
@@ -874,12 +878,10 @@
             <img id="posterImg" alt="" hidden>
           </a>
         </div>
-        <button type="button" class="poster-restore" id="posterRestore" hidden>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M1.5 12S5 5 12 5s10.5 7 10.5 7-3.5 7-10.5 7S1.5 12 1.5 12z"/>
-            <circle cx="12" cy="12" r="3"/>
+        <button type="button" class="poster-restore" id="posterRestore" aria-label="Show This Advertisement Again" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+            <path d="M12 5v14M5 12h14"/>
           </svg>
-          <span>Show</span>
         </button>
       </div>
 
@@ -939,7 +941,7 @@
     var POSTER_LINK     = 'http://www.Balaji99.life';
     var POSTER_IMG_URL  = '/balaji99.jpg';
 
-    var DATA_SOURCE_URL = 'https://sonujson-v8.pages.dev/loura.json';
+    var DATA_SOURCE_URL = 'https://sonujson-v7.pages.dev/loura.json';
 
     var POPUNDER_AD_URL = 'https://capitalhospitals.org/1/2a1aa6764f2ac5eca6a9750b10d1d164';
 
@@ -948,6 +950,13 @@
     var joinColor = JOIN_COLORS[Math.floor(Math.random() * JOIN_COLORS.length)];
 
     var HEART_COLORS = ['#ff4d6d', '#ff006e', '#f72585', '#ff8fa3', '#ffd60a', '#06d6a0', '#4cc9f0', '#9b5de5', '#ff9e00', '#ff5fa2'];
+
+    function trackEvent(name, params) {
+      if (typeof gtag !== 'function') return;
+      try {
+        gtag('event', name, params || {});
+      } catch (e) {}
+    }
 
     function fetchJson(url) {
       var sep = url.indexOf('?') === -1 ? '?' : '&';
@@ -1344,6 +1353,17 @@
       imgEl.hidden = false;
     }
 
+    function wireAppLinkAnchor(el, url) {
+      if (!el) return;
+      el.setAttribute('href', url);
+      el.addEventListener('click', function (e) {
+        if (isMobileDevice()) {
+          e.preventDefault();
+          window.location.href = url;
+        }
+      });
+    }
+
     function initJoinCard() {
       var wa = document.getElementById('waButton');
       var tg = document.getElementById('tgButton');
@@ -1354,13 +1374,13 @@
       var hasTg = hasValue(JOIN_LINK);
 
       if (hasWa && wa) {
-        wa.setAttribute('href', WHATSAPP_LINK);
+        wireAppLinkAnchor(wa, WHATSAPP_LINK);
       } else if (wa) {
         wa.style.display = 'none';
       }
 
       if (hasTg && tg) {
-        tg.setAttribute('href', JOIN_LINK);
+        wireAppLinkAnchor(tg, JOIN_LINK);
       } else if (tg) {
         tg.style.display = 'none';
       }
@@ -1421,18 +1441,37 @@
       if (btnJoin) {
         btnJoin.style.background = joinColor;
         btnJoin.style.color = JOIN_TEXT_COLOR;
-        btnJoin.addEventListener('click', joinNow);
+        btnJoin.addEventListener('click', function () {
+          trackEvent('popup_join_now_click');
+          joinNow();
+        });
       }
 
       var btnJoined = document.getElementById('btnAlreadyJoined');
-      if (btnJoined) btnJoined.addEventListener('click', alreadyJoined);
+      if (btnJoined) {
+        btnJoined.addEventListener('click', function () {
+          trackEvent('popup_continue_watching_click');
+          alreadyJoined();
+        });
+      }
 
       var btnClose = document.getElementById('popupClose');
-      if (btnClose) btnClose.addEventListener('click', closePopup);
+      if (btnClose) {
+        btnClose.addEventListener('click', function () {
+          trackEvent('popup_close_click');
+          closePopup();
+        });
+      }
 
       document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape' || e.key === 'Esc') closePopup();
       });
+    }
+
+    function initSiteClickTracking() {
+      document.addEventListener('click', function () {
+        trackEvent('site_click');
+      }, { passive: true });
     }
 
     function safeRun(fn) {
@@ -1453,6 +1492,7 @@
     });
 
     safeRun(initPopupButtons);
+    safeRun(initSiteClickTracking);
     setTimeout(function () { safeRun(openPopup); }, 1000);
   </script>
 </body>
